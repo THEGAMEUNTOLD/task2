@@ -1,0 +1,38 @@
+@font-face {
+    font-family: fontq;
+    src: url(font/Veltania\ Display\ Demo.otf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#page {
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    background-image: url(https://plus.unsplash.com/premium_photo-1667834373678-4bbe90a8f5c3?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: top;
+    text-align: center;
+    font-size: 30px;
+    padding: 100px;
+}
+h1{
+    font-family: fontq;
+    color: rgb(77, 49, 26);
+    
+
+}
+button{
+    background-color: transparent;
+    padding: 10px 25px;
+    font-family: fontq;
+    margin-top: 20px;
+    color:black;
+}
